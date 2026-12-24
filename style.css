@@ -1,0 +1,34 @@
+:root { --ink:#16181f; --muted:#5a5f6e; --bg:#faf8f2; --card:#ffffff; --night:#0a0b0e; --ivory:#faf8f2; --red:#c92a37; --rule:#e4e0d4; }
+* { box-sizing: border-box; }
+body { margin:0; font:17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+img { max-width:100%; height:auto; display:block; }
+a { color:var(--red); }
+.wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
+.hero { background:var(--night); color:var(--ivory); text-align:center; padding:56px 0 48px; }
+.hero .icon { width:112px; height:112px; border-radius:26px; margin:0 auto 18px; }
+.hero h1 { font-size:clamp(2rem, 6vw, 3.1rem); line-height:1.12; margin:0 0 12px; }
+.lead { font-size:1.15rem; color:#c9cbd3; max-width:580px; margin:0 auto 22px; }
+.soon { display:inline-block; background:var(--red); color:#fff; font-weight:600; padding:12px 24px; border-radius:999px; }
+.badges { list-style:none; padding:0; margin:24px 0 0; display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+.badges li { border:1px solid #4a4d57; border-radius:999px; padding:5px 14px; font-size:.95rem; }
+section { padding:44px 0; }
+h2 { line-height:1.25; }
+section h2 { font-size:clamp(1.5rem, 4vw, 2rem); margin:0 0 8px; text-align:center; }
+.sub { text-align:center; color:var(--muted); max-width:620px; margin:0 auto 26px; }
+.grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+.shot { margin:0; background:var(--card); border:1px solid var(--rule); border-radius:16px; overflow:hidden; }
+.shot figcaption, .point { padding:14px 18px 16px; }
+.shot strong { display:block; }
+.shot span, .point p { color:var(--muted); font-size:.97rem; margin:0; }
+.point { background:var(--card); border:1px solid var(--rule); border-radius:16px; }
+.point h3 { margin:0 0 4px; font-size:1.05rem; }
+.doc { max-width:700px; margin:0 auto; padding:32px 16px 48px; }
+.doc header { display:flex; align-items:center; gap:14px; margin-bottom:24px; }
+.doc header img { width:56px; height:56px; border-radius:14px; }
+.doc h1 { font-size:1.55rem; line-height:1.25; margin:0; }
+.doc h2 { font-size:1.1rem; margin:22px 0 6px; }
+.card { background:var(--card); border:1px solid var(--rule); border-radius:16px; padding:8px 22px 18px; }
+.updated { color:var(--muted); font-size:.95rem; }
+.short { background:#f3efe3; border-radius:12px; padding:10px 14px; }
+ul { padding-left:20px; }
+footer { padding:28px 0 44px; text-align:center; color:var(--muted); font-size:.95rem; }
